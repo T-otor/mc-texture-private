@@ -1,0 +1,27 @@
+{
+  "mob.zombie.say": {
+    "sounds": [
+      {
+        "name": "mob/zombie/say1"
+      },
+      {
+        "name": "mob/zombie/say2"
+      },
+      {
+        "name": "mob/zombie/say3"
+      },
+      {
+        "name": "mob/zombie/say4"
+      }
+    ],
+    "subtitle": "subtitles.mob.zombie.say"
+  },
+
+  "music_disc.tears": {
+    "sounds": [
+      {
+        "name": "records/tears"
+      }
+    ]
+  }
+}
